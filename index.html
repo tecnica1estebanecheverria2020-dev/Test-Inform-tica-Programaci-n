@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E.E.S.T Nº1 - Test de Carreras</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+   
+    <div class="floating-element float-1"></div>
+    <div class="floating-element float-2"></div>
+    <div class="floating-element float-3"></div>
+
+    <div class="container">
+      
+        <div class="main-header">
+            <div class="logo-section">
+                <img src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/1517584954248.jfif-GqhMBclIjLGUo5jjsEgLzfLryXxtLc.jpeg" alt="E.E.S.T Nº1 Logo" class="logo-large">
+                <div class="school-info">
+                    <div class="school-name-large">E.E.S.T Nº1</div>
+                    <div class="school-subtitle-large">Esteban Echeverria</div>
+                </div>
+            </div>
+
+            <div class="info-section">
+                <div class="info-block">
+                    <div class="info-block-title">Bienvenido</div>
+                    <div class="info-block-text">Descubre tu verdadera vocación a través de nuestro test interactivo diseñado especialmente para orientarte en tu camino profesional dentro de la tecnología.</div>
+                </div>
+
+                <div class="info-block">
+                    <div class="info-block-title">Nuestras Carreras</div>
+                    <div class="info-block-text">📱 Técnico en Informática Personal y Profesional | 💻 Técnico en Programación. Dos caminos diferentes en el mundo tecnológico te esperan.</div>
+                </div>
+
+                <div class="info-block">
+                    <div class="info-block-title">Cómo Funciona</div>
+                    <div class="info-block-text">Responde 10 preguntas diseñadas para evaluar tus habilidades y preferencias. Al final obtendrás una recomendación personalizada y podrás descargar tus resultados en Excel.</div>
+                </div>
+            </div>
+        </div>
+
+       
+        <div id="welcomeSection" class="welcome-section">
+            <h1 class="title">Descubre Tu Carrera Ideal</h1>
+            <p class="subtitle">
+                Realiza nuestro test interactivo con 10 preguntas diseñadas para evaluar tu afinidad con cada carrera. Descubre qué camino se adapta mejor a tus habilidades, preferencias y pasión por la tecnología.
+            </p>
+            <button class="btn" onclick="startTest()">Comenzar el Test</button>
+        </div>
+
+      
+        <div id="testSection" class="test-section hidden">
+            <div class="progress-bar">
+                <div id="progressFill" class="progress-fill" style="width: 0%"></div>
+            </div>
+            <p class="progress-text">Pregunta <span id="questionNumber" class="question-number">1</span> de 10</p>
+            
+            <div id="questionContainer">
+                <div class="question" id="questionText"></div>
+                <div class="options-container" id="optionsContainer"></div>
+            </div>
+        </div>
+
+       
+        <div id="resultsSection" class="results-section hidden">
+            <h2 class="results-title">Tus Resultados</h2>
+            
+            <div class="recommendation">
+                <div class="recommendation-emoji" id="recommendationEmoji"></div>
+                <div class="recommendation-title" id="recommendationTitle"></div>
+                <div class="recommendation-subtitle" id="recommendationSubtitle"></div>
+            </div>
+
+            <div class="careers-comparison">
+                <div class="career-card">
+                    <div class="career-name">📱 Técnico en Informática</div>
+                    <div class="percentage-container">
+                        <div class="percentage-label">Tu afinidad:</div>
+                        <div class="percentage-bar">
+                            <div id="informaticaFill" class="percentage-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="percentage-text" id="informaticaPercent">0%</div>
+                    <div class="career-info">
+                        <div class="info-title">¿Qué aprenderás?</div>
+                        <div>Mantenimiento de equipos, reparación de hardware, sistemas operativos, redes, instalación de software y soporte técnico.</div>
+                    </div>
+                </div>
+
+                <div class="career-card">
+                    <div class="career-name">💻 Técnico en Programación</div>
+                    <div class="percentage-container">
+                        <div class="percentage-label">Tu afinidad:</div>
+                        <div class="percentage-bar">
+                            <div id="programacionFill" class="percentage-fill" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    <div class="percentage-text" id="programacionPercent">0%</div>
+                    <div class="career-info">
+                        <div class="info-title">¿Qué aprenderás?</div>
+                        <div>Desarrollo web, bases de datos, lenguajes de programación, aplicaciones, algoritmos y soluciones de software.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="btn btn-download" onclick="downloadResults()">📥 Descargar Resultados</button>
+                <button class="btn btn-restart" onclick="restartTest()">🔄 Realizar Otro Test</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="JavaScript/script.js"></script>
+</body>
+</html>
